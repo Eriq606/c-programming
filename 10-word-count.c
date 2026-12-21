@@ -11,12 +11,14 @@ main(){
 	 * A program to count characters, words, and lines.
 	 * */
 	int c, nc, nw, nl, state;
-	nc = nw = nl = 0;
 	state = OUT;
-	while((c = getchar()) != EOF){
-		++nc;
+	for(nc = nw = nl = 0;(c = getchar()) != EOF;++nc){
+		putchar(c);
 		if(c == NEWLINE) ++nl;
-		if(c == BLANK || c == NEWLINE || c == TAB) state = OUT;
+		if(c == BLANK || c == NEWLINE || c == TAB){
+			if(state == IN) putchar('\n');
+			state = OUT;
+		}
 		else if(state == OUT){
 		       	state = IN;
 			++nw;
