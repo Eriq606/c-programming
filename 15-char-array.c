@@ -19,7 +19,6 @@ main(){
 			copy(longest, line);
 			max = len;
 		}
-	int i;
 	printf("%s: %d\n", longest, max);	
 }
 
