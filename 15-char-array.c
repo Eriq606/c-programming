@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#define MAXLINE	3
+#define MAXLINE	1000
 
 /*
  * A program to take input lines, and save the longest lines and their length.
@@ -35,4 +35,5 @@ int getline(char s[]){
 void copy(char to[], char from[]){
 	int i;
 	for(i = 0; from[i] != '\0'; to[i++] = from[i]);
+	to[i] = '\0';
 }
