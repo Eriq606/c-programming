@@ -13,7 +13,6 @@ main(){
 	char lines[MAXLINES][MAXLEN];
 	int c, nc, line_idx, char_idx;
 	int previous = -1;
-	char overflown = FALSE;
 	for(
 		c = nc = line_idx = char_idx = 0;
 		(c = getchar()) != EOF && line_idx < MAXLINES;

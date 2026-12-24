@@ -1,5 +1,13 @@
 #include <stdio.h>
+#define TRUE	1
 
 main(){
-	printf("Hello, World!\n");
+	/*
+	 *   0000 0000 0000 0000 0000 0000 0000 0000
+	 *   1111 1111 1111 1111 1111 1111 1111 1111
+	 * 1 0000 0000 0000 0000 0000 0000 0000 0000
+	 * */
+	char happy = TRUE;
+	int two = 0x70000000;
+	printf("%d\n", two);
 }
